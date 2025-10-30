@@ -1,0 +1,8 @@
+{
+  "qini_auc": 0.14852180206942922,
+  "uplift_at_30pct_overall": 0.0026870722292580774,
+  "n_train": 1118367,
+  "n_valid": 279592,
+  "treatment_share_train": 0.8503389316744862,
+  "treatment_share_valid": 0.8503390654954363
+}
